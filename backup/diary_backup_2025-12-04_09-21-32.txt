@@ -1,0 +1,10 @@
+---- My Personal Diary ----
+------------------------------
+[04/12/2025]
+Mood: Happy 
+Entry: I created my first dairy with file handling
+------------------------------
+[05/12/2026]
+Mood: Excited 
+Entry: I am working with file handling very well now 
+------------------------------
